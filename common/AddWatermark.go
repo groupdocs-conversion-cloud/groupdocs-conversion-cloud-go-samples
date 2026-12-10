@@ -12,9 +12,9 @@ func AddWatermark() {
 	watermark := models.WatermarkOptions{
 		Text:       "Sample watermark",
 		Color:      "Red",
-		Width:      100,
-		Height:     100,
-		Background: true,
+		Width:      models.PtrInt32(100),
+		Height:     models.PtrInt32(100),
+		Background: models.PtrBool(true),
 	}
 
 	settings := models.ConvertSettings{

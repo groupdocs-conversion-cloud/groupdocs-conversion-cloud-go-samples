@@ -15,7 +15,7 @@ func ConvertSpreadsheetBySpecifyingFontsubstitution() {
 		OutputPath: "converted",
 		LoadOptions: &models.SpreadsheetLoadOptions{
 			DefaultFont:     "Helvetica",
-			OnePagePerSheet: true,
+			OnePagePerSheet: models.PtrBool(true),
 			FontSubstitutes: map[string]string{
 				"Tahoma":          "Arial",
 				"Times New Roman": "Arial",

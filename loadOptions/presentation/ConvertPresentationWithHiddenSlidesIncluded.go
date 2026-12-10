@@ -15,7 +15,7 @@ func ConvertPresentationWithHiddenSlidesIncluded() {
 		OutputPath: "converted",
 		LoadOptions: &models.PresentationLoadOptions{
 			Format:           "pptx",
-			ShowHiddenSlides: true,
+			ShowHiddenSlides: models.PtrBool(true),
 		},
 	}
 

@@ -15,7 +15,7 @@ func ConvertHtmlWithPageNumbering() {
 		OutputPath: "converted",
 		LoadOptions: &models.WebLoadOptions{
 			Format:        "html",
-			PageNumbering: true,
+			PageNumbering: models.PtrBool(true),
 		},
 	}
 

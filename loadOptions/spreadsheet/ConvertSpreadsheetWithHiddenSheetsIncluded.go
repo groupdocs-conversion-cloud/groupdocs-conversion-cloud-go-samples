@@ -14,8 +14,8 @@ func ConvertSpreadsheetWithHiddenSheetsIncluded() {
 		FilePath:   "Spreadsheet/with_hidden_sheet.xlsx",
 		OutputPath: "converted",
 		LoadOptions: &models.SpreadsheetLoadOptions{
-			ShowHiddenSheets: true,
-			OnePagePerSheet:  true,
+			ShowHiddenSheets: models.PtrBool(true),
+			OnePagePerSheet:  models.PtrBool(true),
 		},
 	}
 

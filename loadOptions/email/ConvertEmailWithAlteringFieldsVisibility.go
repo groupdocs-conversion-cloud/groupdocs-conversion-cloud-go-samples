@@ -15,11 +15,11 @@ func ConvertEmailWithAlteringFieldsVisibility() {
 		OutputPath: "converted",
 		LoadOptions: &models.EmailLoadOptions{
 			Format:                  "msg",
-			DisplayHeader:           false,
-			DisplayFromEmailAddress: false,
-			DisplayToEmailAddress:   false,
-			DisplayCcEmailAddress:   false,
-			DisplayBccEmailAddress:  false,
+			DisplayHeader:           models.PtrBool(false),
+			DisplayFromEmailAddress: models.PtrBool(false),
+			DisplayToEmailAddress:   models.PtrBool(false),
+			DisplayCcEmailAddress:   models.PtrBool(false),
+			DisplayBccEmailAddress:  models.PtrBool(false),
 		},
 	}
 

@@ -13,7 +13,7 @@ func ConvertNoteBySpecifyingFontSubstitution() {
 		Format:     "pdf",
 		FilePath:   "Note/sample.one",
 		OutputPath: "converted",
-		LoadOptions: &models.OneLoadOptions{
+		LoadOptions: &models.NoteLoadOptions{
 			Format: "one",
 			FontSubstitutes: map[string]string{
 				"Tahoma":          "Arial",

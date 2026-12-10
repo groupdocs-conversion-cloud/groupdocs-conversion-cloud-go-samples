@@ -14,10 +14,10 @@ func ConvertToHtml() {
 		FilePath:   "WordProcessing/four-pages.docx",
 		OutputPath: "converted",
 		ConvertOptions: &models.WebConvertOptions{
-			FromPage:               1,
-			PagesCount:             1,
-			FixedLayout:            true,
-			FixedLayoutShowBorders: true,
+			FromPage:               models.PtrInt32(1),
+			PagesCount:             models.PtrInt32(1),
+			FixedLayout:            models.PtrBool(true),
+			FixedLayoutShowBorders: models.PtrBool(true),
 		},
 	}
 

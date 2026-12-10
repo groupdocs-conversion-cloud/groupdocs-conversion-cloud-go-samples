@@ -14,8 +14,8 @@ func ConvertToImage() {
 		FilePath:   "WordProcessing/four-pages.docx",
 		OutputPath: "converted",
 		ConvertOptions: &models.ImageConvertOptions{
-			FromPage:   1,
-			PagesCount: 2,
+			FromPage:   models.PtrInt32(1),
+			PagesCount: models.PtrInt32(2),
 		},
 	}
 

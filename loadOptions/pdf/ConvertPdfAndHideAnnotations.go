@@ -15,7 +15,7 @@ func ConvertPdfAndHideAnnotations() {
 		OutputPath: "converted",
 		LoadOptions: &models.PdfLoadOptions{
 			Format:             "pdf",
-			HidePdfAnnotations: true,
+			HidePdfAnnotations: models.PtrBool(true),
 		},
 	}
 

@@ -15,7 +15,7 @@ func ConvertSpreadsheetAndHideComments() {
 		OutputPath: "converted",
 		LoadOptions: &models.SpreadsheetLoadOptions{
 			PrintComments:   models.PrintCommentsEnumPrintNoComments,
-			OnePagePerSheet: true,
+			OnePagePerSheet: models.PtrBool(true),
 		},
 	}
 

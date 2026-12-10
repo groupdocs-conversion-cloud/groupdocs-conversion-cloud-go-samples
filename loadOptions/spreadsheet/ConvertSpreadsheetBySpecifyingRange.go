@@ -15,7 +15,7 @@ func ConvertSpreadsheetBySpecifyingRange() {
 		OutputPath: "converted",
 		LoadOptions: &models.SpreadsheetLoadOptions{
 			ConvertRange:    "10:30",
-			OnePagePerSheet: true,
+			OnePagePerSheet: models.PtrBool(true),
 		},
 	}
 

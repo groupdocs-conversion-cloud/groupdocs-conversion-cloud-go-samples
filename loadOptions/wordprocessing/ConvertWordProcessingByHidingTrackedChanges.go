@@ -14,7 +14,7 @@ func ConvertWordProcessingByHidingTrackedChanges() {
 		FilePath:   "WordProcessing/with_tracked_changes.docx",
 		OutputPath: "converted",
 		LoadOptions: &models.WordProcessingLoadOptions{
-			HideWordTrackedChanges: true,
+			HideWordTrackedChanges: models.PtrBool(true),
 		},
 	}
 

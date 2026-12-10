@@ -15,7 +15,7 @@ func ConvertPdfAndFlattenAllFields() {
 		OutputPath: "converted",
 		LoadOptions: &models.PdfLoadOptions{
 			Format:           "pdf",
-			FlattenAllFields: true,
+			FlattenAllFields: models.PtrBool(true),
 		},
 	}
 

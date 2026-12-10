@@ -15,7 +15,7 @@ func ConvertTxtByControllingTrailingSpacesBehavior() {
 		OutputPath: "converted",
 		LoadOptions: &models.TxtLoadOptions{
 			TrailingSpacesOptions:          models.TrailingSpacesOptionsEnumTrim,
-			DetectNumberingWithWhitespaces: true,
+			DetectNumberingWithWhitespaces: models.PtrBool(true),
 		},
 	}
 

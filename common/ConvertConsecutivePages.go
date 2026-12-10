@@ -14,8 +14,8 @@ func ConvertConsecutivePages() {
 		FilePath:   "WordProcessing/four-pages.docx",
 		OutputPath: "converted",
 		ConvertOptions: &models.PdfConvertOptions{
-			FromPage:   2,
-			PagesCount: 2,
+			FromPage:   models.PtrInt32(2),
+			PagesCount: models.PtrInt32(2),
 		},
 	}
 

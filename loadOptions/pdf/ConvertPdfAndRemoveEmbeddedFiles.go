@@ -15,7 +15,7 @@ func ConvertPdfAndRemoveEmbeddedFiles() {
 		OutputPath: "converted",
 		LoadOptions: &models.PdfLoadOptions{
 			Format:              "pdf",
-			RemoveEmbeddedFiles: true,
+			RemoveEmbeddedFiles: models.PtrBool(true),
 		},
 	}
 

@@ -14,9 +14,9 @@ func ConvertToWordProcessing() {
 		FilePath:   "Pdf/sample.pdf",
 		OutputPath: "converted",
 		LoadOptions: &models.PdfLoadOptions{
-			HidePdfAnnotations:  true,
-			RemoveEmbeddedFiles: false,
-			FlattenAllFields:    true,
+			HidePdfAnnotations:  models.PtrBool(true),
+			RemoveEmbeddedFiles: models.PtrBool(false),
+			FlattenAllFields:    models.PtrBool(true),
 		},
 		ConvertOptions: &models.WordProcessingConvertOptions{},
 	}

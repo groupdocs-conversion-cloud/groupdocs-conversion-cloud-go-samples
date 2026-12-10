@@ -15,7 +15,7 @@ func ConvertTxtByControllingLeadingSpacesBehavior() {
 		OutputPath: "converted",
 		LoadOptions: &models.TxtLoadOptions{
 			LeadingSpacesOptions:           models.LeadingSpacesOptionsEnumConvertToIndent,
-			DetectNumberingWithWhitespaces: true,
+			DetectNumberingWithWhitespaces: models.PtrBool(true),
 		},
 	}
 

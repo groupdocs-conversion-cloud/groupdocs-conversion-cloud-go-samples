@@ -14,8 +14,8 @@ func ConvertSpreadsheetBySkippingEmptyRowsAndColumns() {
 		FilePath:   "Spreadsheet/sample.xlsx",
 		OutputPath: "converted",
 		LoadOptions: &models.SpreadsheetLoadOptions{
-			SkipEmptyRowsAndColumns: true,
-			OnePagePerSheet:         true,
+			SkipEmptyRowsAndColumns: models.PtrBool(true),
+			OnePagePerSheet:         models.PtrBool(true),
 		},
 	}
 

@@ -15,8 +15,8 @@ func ConvertCsvByConvertingDateTimeAndNumericData() {
 		OutputPath: "converted",
 		LoadOptions: &models.CsvLoadOptions{
 			Format:              "csv",
-			ConvertDateTimeData: true,
-			ConvertNumericData:  true,
+			ConvertDateTimeData: models.PtrBool(true),
+			ConvertNumericData:  models.PtrBool(true),
 		},
 	}
 

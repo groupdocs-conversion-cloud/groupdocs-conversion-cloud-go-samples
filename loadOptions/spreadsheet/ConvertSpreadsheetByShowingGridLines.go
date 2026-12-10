@@ -14,8 +14,8 @@ func ConvertSpreadsheetByShowingGridLines() {
 		FilePath:   "Spreadsheet/sample.xlsx",
 		OutputPath: "converted",
 		LoadOptions: &models.SpreadsheetLoadOptions{
-			ShowGridLines:   true,
-			OnePagePerSheet: true,
+			ShowGridLines:   models.PtrBool(true),
+			OnePagePerSheet: models.PtrBool(true),
 		},
 	}
 

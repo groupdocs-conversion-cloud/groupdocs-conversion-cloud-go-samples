@@ -14,9 +14,9 @@ func ConvertToSpreadsheet() {
 		FilePath:   "WordProcessing/four-pages.docx",
 		OutputPath: "converted",
 		ConvertOptions: &models.SpreadsheetConvertOptions{
-			FromPage:   2,
-			PagesCount: 1,
-			Zoom:       150,
+			FromPage:   models.PtrInt32(2),
+			PagesCount: models.PtrInt32(1),
+			Zoom:       models.PtrInt32(150),
 		},
 	}
 
